@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Si usas estos datos en tu investigacion, por favor cita este repositorio."
+type: dataset
+title: "Censos del Peru: Repositorio de Microdatos Censales"
+authors:
+  - family-names: "Quispe Ortogorin"
+    given-names: "Diego"
+repository-code: "https://github.com/dqiego/censos-peru"
+url: "https://huggingface.co/censos-peru"
+abstract: >-
+  Repositorio abierto con microdatos, tablas agregadas y documentacion
+  de todos los censos realizados en la historia del Peru. Incluye datos
+  de poblacion, vivienda, agropecuarios, economicos y comunitarios
+  desde 1836 hasta 2017.
+keywords:
+  - peru
+  - censo
+  - microdatos
+  - poblacion
+  - vivienda
+  - INEI
+  - IPUMS
+  - datos abiertos
+license: MIT
+version: "0.1.0"
+date-released: "2026-04-03"
